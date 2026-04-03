@@ -1,0 +1,5 @@
+"..\bin\STARTUP.obj",
+"..\bin\main.obj",
+"..\bin\uart.obj" 
+TO "..\bin\UART_Tx" 
+PRINT(".\Listings\UART_Tx.m51") CODE( 0X0000-0X0FFF )
